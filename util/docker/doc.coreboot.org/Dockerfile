@@ -1,4 +1,4 @@
-FROM alpine:3.19
+FROM alpine:3.23.2
 
 COPY makeSphinx.sh /makeSphinx.sh
 
